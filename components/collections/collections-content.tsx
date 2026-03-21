@@ -252,6 +252,13 @@ const perfumes = [
     image: "/images/perfume-6.jpg",
   },
 ]
+function sendWhatsappmessage(productName:string){
+  const phoneNumber = "918618601526";
+  const message = `I Am Interested In ${productName}`;
+  const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+
+  window.open(url,"_blank");
+}
 
 export function CollectionsContent() {
   const [activeCategory, setActiveCategory] = useState("All")
@@ -339,6 +346,9 @@ export function CollectionsContent() {
                           <p className="text-sm text-ivory mb-1">Top: {perfume.notes.top}</p>
                           <p className="text-sm text-ivory mb-1">Heart: {perfume.notes.heart}</p>
                           <p className="text-sm text-ivory">Base: {perfume.notes.base}</p>
+                          <button className="inline-block bg-charcoal text-gold cursor-pointer py-5 px-5 rounded-lg border border-gold my-5"
+                          onClick= {()=>sendWhatsappmessage(perfume.name)}
+                          >Buy Now</button>
                         </div>
                       </div>
                     </div>
