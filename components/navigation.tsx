@@ -40,7 +40,7 @@ export function Navigation() {
             {/* Logo */}
             <Link href="/" className="group flex items-center">
               <Image
-                src="/images/vespera-logo.png"
+                src="/images/Vespera_logo.png"
                 alt="Vespera Logo"
                 width={200}
                 height={50}

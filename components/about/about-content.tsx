@@ -32,12 +32,12 @@ const timeline = [
   {
     year: "2005",
     title: "Global Recognition",
-    description: "VESPERA receives the Grand Prix International du Parfum, cementing its place among legendary houses.",
+    description: "VESPERRA receives the Grand Prix International du Parfum, cementing its place among legendary houses.",
   },
   {
     year: "2024",
     title: "Modern Legacy",
-    description: "The atelier welcomes a new generation of master perfumers, carrying forward the VESPERA vision.",
+    description: "The atelier welcomes a new generation of master perfumers, carrying forward the VESPERRA vision.",
   },
 ]
 
@@ -49,7 +49,7 @@ export function AboutContent() {
         <div className="absolute inset-0">
           <Image
             src="/images/about-hero.jpg"
-            alt="VESPERA Atelier"
+            alt="VESPERRA Atelier"
             fill
             className="object-cover"
             priority
@@ -67,7 +67,7 @@ export function AboutContent() {
             <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl text-ivory tracking-wide">
               The House of
               <br />
-              <span className="italic">VESPERA</span>
+              <span className="italic">VESPERRA</span>
             </h1>
           </FadeIn>
           <FadeIn delay={0.4}>
@@ -83,7 +83,7 @@ export function AboutContent() {
             <FadeIn>
               <p className="font-serif text-2xl md:text-3xl lg:text-4xl text-ivory leading-relaxed">
                 <TextReveal delay={0.2}>
-                  Born from a passion for the extraordinary, VESPERA represents the pinnacle of haute parfumerie. We craft fragrances that become invisible companions through life's most cherished moments.
+                  Born from a passion for the extraordinary, VESPERRA represents the pinnacle of haute parfumerie. We craft fragrances that become invisible companions through life's most cherished moments.
                 </TextReveal>
               </p>
             </FadeIn>
@@ -129,7 +129,7 @@ export function AboutContent() {
                     <p className="text-muted-foreground leading-relaxed mb-6">
                       Raised among the jasmine fields of Grasse, ALLI inherited her grandmother's 
                       gift for discerning the subtlest nuances in nature's most precious essences. 
-                      After apprenticing with the legendary houses of France, she founded VESPERA 
+                      After apprenticing with the legendary houses of France, she founded VESPERRA 
                       with a singular vision: to create fragrances that transcend trends and touch 
                       the soul.
                     </p>
@@ -154,7 +154,7 @@ export function AboutContent() {
                   <GoldDivider className="w-24 mb-8" />
                   <FadeIn delay={0.3}>
                     <p className="text-muted-foreground leading-relaxed mb-6">
-                      Aditya brings visionary expertise and innovative thinking to VESPERA, 
+                      Aditya brings visionary expertise and innovative thinking to VESPERRA, 
                       working alongside ALLI to shape the brand's evolution. With a deep 
                       commitment to excellence and authenticity, he co-leads the atelier with 
                       a modern perspective.
@@ -162,7 +162,7 @@ export function AboutContent() {
                   </FadeIn>
                   <FadeIn delay={0.4}>
                     <p className="text-muted-foreground leading-relaxed">
-                      Together with ALLI, Aditya ensures that VESPERA continues to honor 
+                      Together with ALLI, Aditya ensures that VESPERRA continues to honor 
                       timeless traditions while embracing contemporary innovation in haute parfumerie.
                     </p>
                   </FadeIn>
@@ -260,7 +260,7 @@ export function AboutContent() {
         <div className="container mx-auto px-6 lg:px-12 text-center">
           <FadeIn>
             <h2 className="font-serif text-4xl md:text-5xl text-ivory mb-6">
-              Experience VESPERA
+              Experience VESPERRA
             </h2>
           </FadeIn>
           <FadeIn delay={0.2}>

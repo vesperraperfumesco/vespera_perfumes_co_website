@@ -15,7 +15,7 @@ const perfumes = [
     description: "A deep-sea dive in a bottle: cold, salty, and much darker than the original Chrome.",
     notes: { top: "Green Mandarin", heart: "Sea Notes, Juniper", base: "Cashmeran, Amber" },
     price: "₹599",
-    image: "/images/perfume-1.jpg",
+    image: "/images/perfume-1.png",
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const perfumes = [
     description: "A warm, 'edible' fragrance that smells like spicy caramel and pure confidence.",
     notes: { top: "Cardamom", heart: "Toffee", base: "Amberwood" },
     price: "₹599",
-    image: "/images/perfume-2.jpg",
+    image: "/images/perfume-2.png",
   },
   {
     id: 3,
@@ -33,7 +33,7 @@ const perfumes = [
     description: "The ultimate 'sporty' scent that smells like a fresh, salty victory in the locker room.",
     notes: { top: "Grapefruit, Sea Notes", heart: "Bay Leaf, Jasmine", base: "Guaiac Wood, Oakmoss" },
     price: "₹599",
-    image: "/images/perfume-3.jpg",
+    image: "/images/perfume-3.png",
   },
   {
     id: 4,
@@ -42,7 +42,7 @@ const perfumes = [
     description: "A reliable, versatile everyday scent with a surprising touch of spicy tobacco.",
     notes: { top: "Lavender, Cardamom, Artemisia", heart: "Tobacco, Cedar, Iris", base: "Musk, Vanilla, Sandalwood" },
     price: "₹599",
-    image: "/images/perfume-4.jpg",
+    image: "/images/perfume-4.png",
   },
   {
     id: 5,
@@ -51,7 +51,7 @@ const perfumes = [
     description: "The 90s legend; a sharp, cold splash of ocean water and clean laundry.",
     notes: { top: "Sea Water, Mint, Lavender", heart: "Sandalwood, Geranium, Neroli", base: "Musk, Tobacco, Cedar" },
     price: "₹599",
-    image: "/images/perfume-5.jpg",
+    image: "/images/perfume-5.png",
   },
   {
     id: 6,
@@ -60,7 +60,7 @@ const perfumes = [
     description: "An icy, fruitier upgrade to the original Hawas that screams 'summer party.'",
     notes: { top: "Frozen Apple, Bergamot, Lemon", heart: "Plum, Orange Blossom, Cardamom", base: "Musk, Amber, Driftwood" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-6.png",
   },
    {
     id: 7,
@@ -69,7 +69,7 @@ const perfumes = [
     description: "A sophisticated 'Swiss Army Knife' scent—dark, citrusy, and slightly smoky.",
     notes: { top: "Bergamot, Grapefruit, Fig Leaf", heart: "Ambroxan, Patchouli, Black Pepper", base: "Incense, Musk, Tonka Bean" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-7.png",
   },
    {
     id: 8,
@@ -78,7 +78,7 @@ const perfumes = [
     description: "A nostalgic, sweet, and synthetic apple-vanilla scent that projects like a beast.",
     notes: { top: "Apple, Lemon, Bergamot", heart: "Rose, Teak Wood, Patchouli", base: "Vanilla, Musk" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-8.png",
   },
    {
     id: 9,
@@ -87,7 +87,7 @@ const perfumes = [
     description: "Clean, crisp, and minimalist—the olfactory equivalent of a freshly ironed white polo.",
     notes: { top: "Grapefruit, Rosemary, Cardamom", heart: "Tuberose, Ylang-Ylang", base: "Suede, Cedar, Vetiver" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-9.png",
   },
    {
     id: 10,
@@ -96,7 +96,7 @@ const perfumes = [
     description: "The gold standard of 'Blue' fragrances: professional, woody, and timelessly classy.",
     notes: { top: "Grapefruit, Lemon, Mint", heart: "Ginger, Jasmine, Nutmeg", base: "Incense, Sandalwood, Cedar" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-10.png",
   },
    {
     id: 11,
@@ -105,7 +105,7 @@ const perfumes = [
     description: "A smooth, floral-leaning masculine scent that feels modern and provocative.",
     notes: { top: "Lavender, Amalfi Lemon", heart: "African Orange Flower", base: "Virginia Cedar, Patchouli" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-11.png",
   },
     {
     id: 12,
@@ -114,7 +114,7 @@ const perfumes = [
     description: "A cozy, sweet masterpiece that smells like roasted chestnuts and warm hugs.",
     notes: { top: "Cardamom, Pink Pepper, Mint", heart: "Sage, Melon, Pineapple", base: "Vanilla, Chestnut, Cedar" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-12.png",
   },
     {
     id: 13,
@@ -123,7 +123,7 @@ const perfumes = [
     description: "A loud, 'metallic' fresh scent that is incredibly bright and long-lasting.",
     notes: { top: "Apple, Ginger, Bergamot", heart: "Sage, Juniper Berries, Geranium", base: "Amberwood, Tonka Bean, Cedar" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-13.png",
   },
     {
     id: 14,
@@ -132,7 +132,7 @@ const perfumes = [
     description: "A powerful, sweet party scent that is famous for being a high-quality 'Ultra Male' dupe.",
     notes: { top: "Apple, Cinnamon, Wild Lavender", heart: "Orange Blossom, Lily-of-the-Valley", base: "Vanilla, Tonka Bean, Amber" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-14.png",
   },
     {
     id: 15,
@@ -141,7 +141,7 @@ const perfumes = [
     description: "A raw, spicy, and wildly popular fragrance that defines modern masculinity.",
     notes: { top: "Calabrian Bergamot, Pepper", heart: "Sichuan Pepper, Lavender", base: "Ambroxan, Cedar" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-15.png",
   },
     {
     id: 16,
@@ -150,7 +150,7 @@ const perfumes = [
     description: "A suave, 'black tie' fragrance that is silky, powdery, and very seductive.",
     notes: { top: "Lemon, Bergamot", heart: "Star Anise, Olive Blossom", base: "Leather, Tobacco, Tonka Bean" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-16.png",
   },
     {
     id: 17,
@@ -159,7 +159,7 @@ const perfumes = [
     description: "Rare, exotic, and pricey; it smells like a luxurious, smoky library in a Five-Star hotel.",
     notes: { top: "Rosewood, Cardamom", heart: "Oud, Sandalwood, Vetiver", base: "Vanilla, Amber, Tonka Bean" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-17.png",
   },
      {
     id: 18,
@@ -168,7 +168,7 @@ const perfumes = [
     description: "The best-selling aquatic of all time; it's the smell of a Mediterranean sea breeze.",
     notes: { top: "Lime, Lemon, Bergamot", heart: "Sea Notes, Peach, Jasmine", base: "White Musk, Cedar, Oakmoss" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-18.png",
   },
      {
     id: 19,
@@ -177,7 +177,7 @@ const perfumes = [
     description: "A 'power-woman' scent that uses masculine lavender to create a bold, floral statement.",
     notes: { top: "Lavender, Mandarin, Blackcurrant", heart: "Lavender, Jasmine, Orange Blossom", base: "Vanilla, Musk, Cedar" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-19.png",
   },
      {
     id: 20,
@@ -186,7 +186,7 @@ const perfumes = [
     description: "A sparkling, bright, and ultra-feminine fruity-floral that is impossible to dislike.",
     notes: { top: "Passionfruit, Grapefruit, Strawberry", heart: "Peony, Vanilla Orchid, Jasmine", base: "Musk, Woody Notes" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-20.png",
   },
      {
     id: 21,
@@ -195,7 +195,7 @@ const perfumes = [
     description: "A sexy, sweet-and-salty 'femme fatale' fragrance in an iconic stiletto bottle.",
     notes: { top: "Almond, Coffee, Bergamot", heart: "Jasmine Sambac, Tuberose", base: "Tonka Bean, Cacao, Vanilla" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-21.png",
   },
      {
     id: 22,
@@ -204,7 +204,7 @@ const perfumes = [
     description: "A dark, moody, and affordable gourmand that leans heavily into sweet fruit and warm sugar.",
     notes: { top: "Pear, Blackcurrant", heart: "Iris, Praline", base: "Vanilla, Patchouli" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-22.png",
   },
     {
     id: 23,
@@ -213,7 +213,7 @@ const perfumes = [
     description: "A joyful, 'pink' floral scent that feels like walking through a sun-drenched garden.",
     notes: { top: "Pear Blossom, Red Berries", heart: "White Gardenia, Jasmine", base: "Brown Sugar, Patchouli" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-23.png",
   },
     {
     id: 24,
@@ -222,7 +222,7 @@ const perfumes = [
     description: "The essence of a chic Parisian woman: elegant, citrusy, and heavy on the patchouli.",
     notes: { top: "Orange, Bergamot", heart: "Rose, Jasmine", base: "Patchouli, White Musk, Vanilla" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-24.png",
   },
     {
     id: 25,
@@ -231,7 +231,7 @@ const perfumes = [
     description: "A classic, cozy floral that feels like a rainy day in London wrapped in a trench coat.",
     notes: { top: "Honeysuckle, Tangerine, Rose", heart: "Jasmine, Tiare Flower, Peony", base: "Musk, Sandalwood" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-25.png",
   },
     {
     id: 26,
@@ -240,7 +240,7 @@ const perfumes = [
     description: "A trendy, vibrant floral that uses 'biotechnology' to keep the freshness lasting all day.",
     notes: { top: "Pear, Tangerine, Bergamot", heart: "Orange Blossom, Neroli, Jasmine", base: "White Musk, Amber, Vanilla" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-26.png",
   },
     {
     id: 27,
@@ -249,12 +249,12 @@ const perfumes = [
     description: "A romantic, velvety 'millefiori' bouquet that feels youthful and high-fashion.",
     notes: { top: "Iris, Peony, Lily-of-the-Valley", heart: "Apricot, Rose, Peach", base: "Vanilla, Tonka Bean, Sandalwood" },
     price: "₹599",
-    image: "/images/perfume-6.jpg",
+    image: "/images/perfume-27.png",
   },
 ]
 function sendWhatsappmessage(productName:string){
   const phoneNumber = "918618601526";
-  const message = `I Am Interested In ${productName}`;
+  const message = `Hi I was going through the website and I am intested in buying *${productName}*.`;
   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
   window.open(url,"_blank");
@@ -274,7 +274,7 @@ export function CollectionsContent() {
         <div className="text-center mb-16 md:mb-24">
           <FadeIn>
             <p className="text-xs tracking-ultra uppercase text-gold mb-4">
-              The VESPERA Collection
+              The VESPERRA Collection
             </p>
           </FadeIn>
           <FadeIn delay={0.2}>

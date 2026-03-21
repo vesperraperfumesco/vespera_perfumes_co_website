@@ -33,7 +33,7 @@ export function ContactContent() {
         <div className="absolute inset-0">
           <Image
             src="/images/contact-hero.jpg"
-            alt="VESPERA Contact"
+            alt="VESPERRA Contact"
             fill
             className="object-cover"
             priority
@@ -77,7 +77,7 @@ export function ContactContent() {
               <FadeIn delay={0.2}>
                 <p className="text-muted-foreground leading-relaxed mb-12">
                   Whether you seek a private consultation, wish to explore our collections, 
-                  or simply desire to immerse yourself in the world of VESPERA, our doors 
+                  or simply desire to immerse yourself in the world of VESPERRA, our doors 
                   are open. Schedule an appointment to experience our atelier firsthand.
                 </p>
               </FadeIn>
@@ -91,7 +91,7 @@ export function ContactContent() {
                     <div>
                       <h3 className="font-serif text-lg text-ivory mb-1">Address</h3>
                       <p className="text-muted-foreground">
-                        Atelier VESPERA<br />
+                        Atelier VESPERRA<br />
                         24 Rue de la Parfumerie<br />
                         06130 Grasse, France
                       </p>

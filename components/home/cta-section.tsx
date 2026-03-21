@@ -31,7 +31,7 @@ export function CTASection() {
 
           <FadeIn delay={0.4}>
             <p className="text-muted-foreground leading-relaxed mb-12 max-w-2xl mx-auto">
-              Each VESPERA fragrance is an invitation to experience the extraordinary. 
+              Each VESPERRA fragrance is an invitation to experience the extraordinary. 
               Explore our curated collection and find the scent that speaks to your soul.
             </p>
           </FadeIn>

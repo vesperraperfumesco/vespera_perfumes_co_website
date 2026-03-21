@@ -9,7 +9,7 @@ export function Footer() {
           <div className="md:col-span-2">
             <Link href="/" className="inline-block mb-6">
               <span className="font-serif text-3xl tracking-luxury text-ivory">
-                VESPERA
+                VESPERRA
               </span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-sm">
@@ -49,7 +49,7 @@ export function Footer() {
               Contact
             </h4>
             <ul className="space-y-3 text-sm text-muted-foreground">
-              <li>Atelier VESPERA</li>
+              <li>Atelier VESPERRA</li>
               <li>24 Rue de la Parfumerie</li>
               <li>Grasse, France 06130</li>
               <li className="pt-2">
@@ -64,7 +64,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-16 pt-8 border-t border-border/20 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground tracking-wider">
-            © {new Date().getFullYear()} VESPERA Perfume Co. All rights reserved.
+            © {new Date().getFullYear()} VESPERRA Perfume Co. All rights reserved.
           </p>
           <div className="flex items-center gap-8">
             <Link href="#" className="text-xs text-muted-foreground hover:text-ivory transition-colors duration-300 tracking-wider">

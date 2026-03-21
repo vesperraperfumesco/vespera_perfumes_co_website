@@ -15,7 +15,7 @@ export function PhilosophySection() {
               <div className="relative aspect-[4/5] overflow-hidden">
                 <Image
                   src= {imgSrc}
-                  alt="VESPERA Atelier"
+                  alt="VESPERRA Atelier"
                   fill
                   className="object-cover"
                 />
@@ -45,7 +45,7 @@ export function PhilosophySection() {
 
             <FadeIn delay={0.4}>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                At VESPERA, we believe that a fragrance is more than a scent—it is an 
+                At VESPERRA, we believe that a fragrance is more than a scent—it is an 
                 invisible signature, a silent companion through life's most precious 
                 moments. 
               </p>

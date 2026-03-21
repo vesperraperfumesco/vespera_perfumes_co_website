@@ -8,24 +8,24 @@ import Image from "next/image"
 const perfumes = [
   {
     id: 1,
-    name: "Noir Éternel",
-    description: "A captivating blend of oud, black amber, and midnight jasmine",
-    notes: "Oud • Black Amber • Jasmine",
-    image: "/images/perfume-1.jpg",
+    name: "Carolina Herrera Good Girl",
+    description: "A sexy, sweet-and-salty 'femme fatale' fragrance in an iconic stiletto bottle.",
+    notes: "Almond • Coffee • Bergamot",
+    image: "/images/perfume-21.png",
   },
   {
     id: 2,
-    name: "Lumière d'Or",
-    description: "Golden saffron intertwined with silk orchid and sandalwood",
-    notes: "Saffron • Orchid • Sandalwood",
-    image: "/images/perfume-2.jpg",
+    name: "Dior Sauvage",
+    description: "A raw, spicy, and wildly popular fragrance that defines modern masculinity.",
+    notes: "Calabrian Bergamot • Lavender • Ambroxan",
+    image: "/images/perfume-15.png",
   },
   {
     id: 3,
-    name: "Velours Nocturne",
-    description: "Velvety rose absolute embraced by smoky incense and vanilla",
-    notes: "Rose • Incense • Vanilla",
-    image: "/images/perfume-3.jpg",
+    name: "Dior Miss Dior",
+    description: "A romantic, velvety 'millefiori' bouquet that feels youthful and high-fashion.",
+    notes: "Lily-of-the-Valley • Rose Peach • Vanilla Sandalwood",
+    image: "/images/perfume-27.png",
   },
 ]
 
