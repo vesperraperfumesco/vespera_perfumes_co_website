@@ -11,21 +11,21 @@ const perfumes = [
     name: "Carolina Herrera Good Girl",
     description: "A sexy, sweet-and-salty 'femme fatale' fragrance in an iconic stiletto bottle.",
     notes: "Almond • Coffee • Bergamot",
-    image: "/images/perfume-21.png",
+    image: "/images/perfume-21.svg",
   },
   {
     id: 2,
     name: "Dior Sauvage",
     description: "A raw, spicy, and wildly popular fragrance that defines modern masculinity.",
     notes: "Calabrian Bergamot • Lavender • Ambroxan",
-    image: "/images/perfume-15.png",
+    image: "/images/perfume-15.svg",
   },
   {
     id: 3,
     name: "Dior Miss Dior",
     description: "A romantic, velvety 'millefiori' bouquet that feels youthful and high-fashion.",
     notes: "Lily-of-the-Valley • Rose Peach • Vanilla Sandalwood",
-    image: "/images/perfume-27.png",
+    image: "/images/perfume-27.svg",
   },
 ]
 
