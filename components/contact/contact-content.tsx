@@ -91,9 +91,7 @@ export function ContactContent() {
                     <div>
                       <h3 className="font-serif text-lg text-ivory mb-1">Address</h3>
                       <p className="text-muted-foreground">
-                        Atelier VESPERRA<br />
-                        24 Rue de la Parfumerie<br />
-                        06130 Grasse, France
+                        Hubballi,Karnataka,580020
                       </p>
                     </div>
                   </div>
@@ -106,8 +104,8 @@ export function ContactContent() {
                     </div>
                     <div>
                       <h3 className="font-serif text-lg text-ivory mb-1">Email</h3>
-                      <a href="mailto:contact@vespera.com" className="text-muted-foreground hover:text-gold transition-colors duration-300">
-                        contact@vespera.com
+                      <a href="mailto:adityamallare@gmail." className="text-muted-foreground hover:text-gold transition-colors duration-300">
+                        adityamallare@gmail.com
                       </a>
                     </div>
                   </div>
