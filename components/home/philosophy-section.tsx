@@ -45,7 +45,7 @@ export function PhilosophySection() {
 
             <FadeIn delay={0.4}>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                At VESPERRA, we believe that a fragrance is more than a scent—it is an 
+                At Vesperra Perfumes Co., we believe that a fragrance is more than a scent—it is an 
                 invisible signature, a silent companion through life's most precious 
                 moments. 
               </p>
@@ -66,7 +66,7 @@ export function PhilosophySection() {
                   "Every fragrance tells a story waiting to be worn."
                 </p>
                 <cite className="text-xs tracking-wider text-gold/70 mt-4 block not-italic">
-                  — Founder And Co-Founder,Vesperra
+                  — Founder And Co-Founder,Vesperra Perfumes Co.
                 </cite>
               </blockquote>
             </FadeIn>

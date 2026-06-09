@@ -5,6 +5,8 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import { Navigation } from '@/components/navigation'
 import { Footer } from '@/components/footer'
+import { Toaster } from '@/components/ui/toaster'
+
 
 const playfair = Playfair_Display({ 
   subsets: ["latin"],
@@ -51,6 +53,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <Toaster />
         <Analytics />
       </body>
     </html>

@@ -8,8 +8,8 @@ export function Footer() {
           {/* Brand */}
           <div className="md:col-span-2">
             <Link href="/" className="inline-block mb-6">
-              <span className="font-serif text-3xl tracking-luxury text-ivory">
-                VESPERRA
+              <span className="font-serif text-3xl tracking-luxury text-ivory uppercase">
+                Vesperra Perfumes Co.
               </span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-sm">
@@ -53,8 +53,8 @@ export function Footer() {
               <li>24 Rue de la Parfumerie</li>
               <li>Grasse, France 06130</li>
               <li className="pt-2">
-                <a href="mailto:contact@vespera.com" className="hover:text-ivory transition-colors duration-300">
-                  contact@vespera.com
+                <a href="mailto:vesperraperfumesco@gmail.com" className="hover:text-ivory transition-colors duration-300">
+                  vesperraperfumesco@gmail.com
                 </a>
               </li>
             </ul>

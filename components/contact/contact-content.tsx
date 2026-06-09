@@ -6,6 +6,7 @@ import { useState } from "react"
 import Image from "next/image"
 import { FadeIn, GoldDivider } from "@/components/scroll-animations"
 import { MapPin, Mail, Phone, Clock } from "lucide-react"
+import { useToast } from "@/hooks/use-toast";
 
 export function ContactContent() {
   const [formState, setFormState] = useState({
@@ -16,15 +17,67 @@ export function ContactContent() {
   })
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitted, setSubmitted] = useState(false)
-
-  const handleSubmit = async (e: React.FormEvent) => {
+  const { toast } = useToast();
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setIsSubmitting(true)
     // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 1500))
-    setIsSubmitting(false)
-    setSubmitted(true)
-  }
+    const paylpad = {
+      name : formState.name,
+      email : formState.email,
+      subject : formState.subject,
+      message : formState.message
+    };
+    try{
+      const responce = await fetch("/api/contact",{
+        method:"POST",
+        headers:{
+          "Content-Type":"application/json",
+        },
+        body:JSON.stringify(paylpad)
+      });
+      const data = await responce.json()
+      if(responce.ok){
+        toast({
+          title: "Email Sent Successfully!",
+          description: "Thank you for your message! We'll get back to you soon.",
+        });
+        setFormState({
+            name: "",
+            email: "",
+            subject: "General Inquiry",
+            message: "",
+
+        })
+      }else{
+         toast({
+          title: "Email Failed",
+          description: data.error || "Failed to send email. Please try again later.",
+          variant: "destructive",
+        });
+      }
+
+    }
+    catch(err){
+      console.error("Failed to send email:", err);
+      toast({
+        title: "Email Failed",
+        description: "Failed to send email. Please try again later or contact us directly.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+    }
+    const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+  ) => {
+    setFormState({ ...formState, [e.target.name]: e.target.value });
+  };
+
+    // await new Promise(resolve => setTimeout(resolve, 1500))
+    // setIsSubmitting(false)
+    // setSubmitted(true)
 
   return (
     <div className="min-h-screen bg-background">
@@ -77,7 +130,7 @@ export function ContactContent() {
               <FadeIn delay={0.2}>
                 <p className="text-muted-foreground leading-relaxed mb-12">
                   Whether you seek a private consultation, wish to explore our collections, 
-                  or simply desire to immerse yourself in the world of VESPERRA, our doors 
+                  or simply desire to immerse yourself in the world of Vesperra Perfumes Co., our doors 
                   are open. Schedule an appointment to experience our atelier firsthand.
                 </p>
               </FadeIn>
@@ -91,7 +144,7 @@ export function ContactContent() {
                     <div>
                       <h3 className="font-serif text-lg text-ivory mb-1">Address</h3>
                       <p className="text-muted-foreground">
-                        Hubballi,Karnataka,580020
+                        Classic Enclave Complex, Club Road, Hubli, 580020
                       </p>
                     </div>
                   </div>
@@ -104,8 +157,8 @@ export function ContactContent() {
                     </div>
                     <div>
                       <h3 className="font-serif text-lg text-ivory mb-1">Email</h3>
-                      <a href="mailto:adityamallare@gmail." className="text-muted-foreground hover:text-gold transition-colors duration-300">
-                        adityamallare@gmail.com
+                      <a href="mailto:vesperraperfumesco@gmail.com" className="text-muted-foreground hover:text-gold transition-colors duration-300">
+                        vesperraperfumesco@gmail.com
                       </a>
                     </div>
                   </div>
@@ -171,9 +224,10 @@ export function ContactContent() {
                       <input
                         type="text"
                         id="name"
+                        name="name"
                         required
                         value={formState.name}
-                        onChange={(e) => setFormState({ ...formState, name: e.target.value })}
+                        onChange={handleChange}
                         className="w-full bg-background border border-border/50 px-4 py-3 text-ivory placeholder:text-muted-foreground focus:border-gold focus:outline-none transition-colors duration-300"
                         placeholder="Enter your name"
                       />
@@ -186,9 +240,10 @@ export function ContactContent() {
                       <input
                         type="email"
                         id="email"
+                        name="email"
                         required
                         value={formState.email}
-                        onChange={(e) => setFormState({ ...formState, email: e.target.value })}
+                        onChange={handleChange}
                         className="w-full bg-background border border-border/50 px-4 py-3 text-ivory placeholder:text-muted-foreground focus:border-gold focus:outline-none transition-colors duration-300"
                         placeholder="Enter your email"
                       />
@@ -200,8 +255,9 @@ export function ContactContent() {
                       </label>
                       <select
                         id="subject"
+                        name="subject"
                         value={formState.subject}
-                        onChange={(e) => setFormState({ ...formState, subject: e.target.value })}
+                        onChange={handleChange}
                         className="w-full bg-background border border-border/50 px-4 py-3 text-ivory focus:border-gold focus:outline-none transition-colors duration-300"
                       >
                         <option value="General Inquiry">General Inquiry</option>
@@ -219,9 +275,10 @@ export function ContactContent() {
                       <textarea
                         id="message"
                         required
+                        name="message"
                         rows={5}
                         value={formState.message}
-                        onChange={(e) => setFormState({ ...formState, message: e.target.value })}
+                        onChange={handleChange}
                         className="w-full bg-background border border-border/50 px-4 py-3 text-ivory placeholder:text-muted-foreground focus:border-gold focus:outline-none transition-colors duration-300 resize-none"
                         placeholder="How may we assist you?"
                       />

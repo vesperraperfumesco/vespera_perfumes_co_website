@@ -10,7 +10,7 @@ const values = [
   },
   {
     title: "Excellence",
-    description: "We source only the rarest ingredients—each selected for its exceptional quality and unique character, never compromising on perfection.",
+    description: "We source only the rarest ingredients-each selected for its exceptional quality and unique character, never compromising on perfection.",
   },
   {
     title: "Sustainability",
@@ -67,7 +67,7 @@ export function AboutContent() {
             <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl text-ivory tracking-wide">
               The House of
               <br />
-              <span className="italic">VESPERRA</span>
+              <span className="italic uppercase">Vesperra Perfumes Co.</span>
             </h1>
           </FadeIn>
           <FadeIn delay={0.4}>
@@ -83,7 +83,7 @@ export function AboutContent() {
             <FadeIn>
               <p className="font-serif text-2xl md:text-3xl lg:text-4xl text-ivory leading-relaxed">
                 <TextReveal delay={0.2}>
-                  Born from a passion for the extraordinary, VESPERRA represents the pinnacle of haute parfumerie. We craft fragrances that become invisible companions through life's most cherished moments.
+                  Born from a passion for the extraordinary, Vesperra Perfumes Co. represents the pinnacle of haute parfumerie. We craft fragrances that become invisible companions through life's most cherished moments.
                 </TextReveal>
               </p>
             </FadeIn>
@@ -92,7 +92,7 @@ export function AboutContent() {
       </section>
 
       {/* Founder Section */}
-      <section className="py-24 md:py-32 bg-background">
+      {/* <section className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
             <FadeIn direction="left">
@@ -115,9 +115,9 @@ export function AboutContent() {
                 </p>
               </FadeIn>
               
-              <div className="space-y-16 mb-12">
+              <div className="space-y-16 mb-12"> */}
                 {/* ALLI - Founder */}
-                <div>
+                {/* <div>
                   <FadeIn delay={0.2}>
                     <h2 className="font-serif text-4xl md:text-5xl text-ivory leading-tight mb-2">
                       Adityeshwar Mallare
@@ -141,10 +141,10 @@ export function AboutContent() {
                       fragrance should be both an intimate pleasure and a timeless legacy.
                     </p>
                   </FadeIn>
-                </div>
+                </div> */}
 
                 {/* Co-Founder */}
-                <div>
+                {/* <div>
                   <FadeIn delay={0.2}>
                     <h2 className="font-serif text-4xl md:text-5xl text-ivory leading-tight mb-2">
                       Ali Patel
@@ -179,7 +179,7 @@ export function AboutContent() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Values */}
       <section className="py-24 md:py-32 bg-charcoal">
@@ -260,7 +260,7 @@ export function AboutContent() {
         <div className="container mx-auto px-6 lg:px-12 text-center">
           <FadeIn>
             <h2 className="font-serif text-4xl md:text-5xl text-ivory mb-6">
-              Experience VESPERRA
+              Experience Vesperra Perfumes Co.
             </h2>
           </FadeIn>
           <FadeIn delay={0.2}>
